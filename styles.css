@@ -127,7 +127,7 @@ body {
     align-items: center;
     justify-content: center;
     padding: 120px 20px 60px;
-    background-image: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=2072&q=80');
+    background-image: url('https://images.unsplash.com/photo-1517433456452-f9633a875f6f?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -297,7 +297,8 @@ body {
 /* Contact Section */
 .contact {
     padding: 100px 20px;
-    background: var(--bg-primary);
+    background: linear-gradient(135deg, #0f172a 0%, #111827 100%);
+    color: white;
 }
 
 .contact-content {
@@ -312,11 +313,11 @@ body {
     font-size: 2rem;
     font-weight: 700;
     margin-bottom: 1rem;
-    color: var(--text-primary);
+    color: #f9fafb;
 }
 
 .contact-info p {
-    color: var(--text-secondary);
+    color: rgba(255, 255, 255, 0.75);
     margin-bottom: 2rem;
     line-height: 1.7;
 }
@@ -329,13 +330,13 @@ body {
 
 .contact-item strong {
     display: block;
-    color: var(--text-primary);
+    color: #f1f5f9;
     margin-bottom: 0.5rem;
     font-size: 1.1rem;
 }
 
 .contact-item p {
-    color: var(--text-secondary);
+    color: rgba(255, 255, 255, 0.7);
     margin: 0;
 }
 
@@ -353,7 +354,7 @@ body {
 
 .form-group label {
     font-weight: 600;
-    color: var(--text-primary);
+    color: #e2e8f0;
 }
 
 .form-group input,
